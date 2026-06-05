@@ -1,0 +1,12 @@
+sentence-transformers
+faiss-cpu
+chromadb
+rank-bm25
+pymupdf
+pandas
+matplotlib
+pyyaml
+ollama
+numpy
+tqdm
+python-dotenv

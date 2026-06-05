@@ -1,0 +1,34 @@
+benchmark:
+  metrics:
+    - retrieval_hit_rate
+    - correctness
+    - latency
+    - hallucination
+  
+  save_results: true
+  plot_results: true
+bm25:
+  top_k: 3
+  lowercase: true
+  remove_stopwords: false
+chroma:
+  chunk_size: 500
+  chunk_overlap: 100
+  top_k: 3
+  persist_directory: data/processed/chroma_db
+embedding:
+  model_name: BAAI/bge-small-en-v1.5
+  device: cpu
+  normalize_embeddings: true
+faiss:
+  chunk_size: 500
+  chunk_overlap: 0
+  top_k: 3
+  index_path: data/processed/faiss_index
+ollama:
+  model: "qwen2.5-coder:3b"
+  temperature: 0.2
+  max_tokens: 512
+tree:
+  top_k: 3
+  # Specific tree configuration parameters can be added here
