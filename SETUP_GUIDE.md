@@ -10,7 +10,7 @@ This document outlines the steps to configure and run the Retrieval Benchmark Fr
 Clone the repository and create a clean Python virtual environment.
 
 ```bash
-git clone <copy link>
+git clone https://github.com/Avaneesh-Karthikeyan/Retrieval-Intelligence-Framework.git
 cd rag-benchmark
 python -m venv venv
 ```
@@ -31,8 +31,9 @@ Ensure Ollama is running in the background, then pull the default model used for
 
 ```bash
 ollama pull qwen2.5-coder:3b
+ollama pull smallthinker:3b  # Alternative reasoning model
 ```
-*(Note: You can update `configs/benchmark_config.yaml` to use a different model if desired)*
+*(Note: You can update `configs/benchmark_config.yaml` to switch between models if desired)*
 
 ## 4. Launch the Dashboard
 Run the interactive Streamlit dashboard to explore the benchmark results and architectural comparisons.

@@ -16,15 +16,26 @@ chroma:
   chunk_overlap: 100
   top_k: 3
   persist_directory: data/processed/chroma_db
+# ==========================================
+# EMBEDDING MODEL CONFIGURATION
+# Used for Dense Vector Representations
+# ==========================================
 embedding:
   model_name: BAAI/bge-small-en-v1.5
   device: cpu
   normalize_embeddings: true
+
 faiss:
   chunk_size: 500
   chunk_overlap: 0
   top_k: 3
   index_path: data/processed/faiss_index
+
+# ==========================================
+# REASONING MODEL CONFIGURATION (LLM)
+# Used for Generation and Benchmark Evaluation
+# Also used in reasoning pipeline: "smallthinker:3b"
+# ==========================================
 ollama:
   model: "qwen2.5-coder:3b"
   temperature: 0.2
